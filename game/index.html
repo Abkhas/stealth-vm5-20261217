@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VESPERGLASS — every mirror shows you twice</title>
+<style>
+  body { margin: 0; background: #081017; display: grid; place-items: center; min-height: 100vh; font-family: system-ui, sans-serif; }
+  main { width: min(1024px, 100vw); }
+  canvas { width: 100%; display: block; }
+  p { color: #cfe9f7; font-size: 14px; line-height: 1.55; padding: 10px 14px; }
+  b { color: #ffe9a8; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="1024" height="640"></canvas>
+  <p><b>VESPERGLASS.</b> Twelve mirror galleries, sixty wardens, and Madame Vesper,
+  who never watches the room — she watches the glass. Amber cones are direct sight;
+  <b>violet cones are reflections</b> bouncing off standing mirrors, so cover that
+  hides you from a warden may still show you to her twice. <b>WASD/arrows</b> move,
+  <b>Shift</b> sneak (walking is loud), <b>Q</b> rotate the nearest mirror (it squeaks
+  and wakes wardens), <b>F</b> smash it for $90 silver (the shards are louder),
+  <b>1–6</b> buy or use tools, hold <b>E</b> at the exit to slip out unseen —
+  pressing it inside any gaze, direct or reflected, drops everything you carry.
+  Polishers re-aim mirrors you turned, listeners hunt noise, and heat rises with
+  every smash. Bank the silver, earn three stars a gallery: unseen, no smash, rich.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
