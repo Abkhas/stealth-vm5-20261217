@@ -1,3 +1,6 @@
+// VESPERGLASS hands itself in here: twelve mirror galleries where amber cones are direct
+// sight and violet cones are reflections, rotate a mirror and wake two wardens, smash it
+// for $90 of silver, or run Madame Vesper's reflection and drop the $380 you carry.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
